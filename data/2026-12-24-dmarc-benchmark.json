@@ -1,0 +1,187 @@
+{
+  "snapshot_date_utc": "2026-12-24",
+  "source_api": "https://getdmarcpulse.com/api/check",
+  "domain_count": 20,
+  "results": [
+    {
+      "domain": "cloudflare.com",
+      "score": 100,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 7,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "openai.com",
+      "score": 100,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 7,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "atlassian.com",
+      "score": 97,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 6,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "fastly.com",
+      "score": 97,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 3,
+      "bimi_present": false,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "linear.app",
+      "score": 97,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 4,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "resend.com",
+      "score": 97,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 1,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "sentry.io",
+      "score": 97,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 5,
+      "bimi_present": false,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "shopify.com",
+      "score": 97,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 4,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "anthropic.com",
+      "score": 94,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 1,
+      "bimi_present": false,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "datadoghq.com",
+      "score": 94,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 9,
+      "bimi_present": false,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "stripe.com",
+      "score": 94,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 7,
+      "bimi_present": false,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "supabase.com",
+      "score": 94,
+      "grade": "A",
+      "dmarc_policy": "reject",
+      "spf_lookups": 2,
+      "bimi_present": false,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "vercel.com",
+      "score": 91,
+      "grade": "A",
+      "dmarc_policy": "quarantine",
+      "spf_lookups": 10,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "slack.com",
+      "score": 89,
+      "grade": "B",
+      "dmarc_policy": "reject",
+      "spf_lookups": 3,
+      "bimi_present": false,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "github.com",
+      "score": 88,
+      "grade": "B",
+      "dmarc_policy": "quarantine",
+      "spf_lookups": 10,
+      "bimi_present": false,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "okta.com",
+      "score": 88,
+      "grade": "B",
+      "dmarc_policy": "reject",
+      "spf_lookups": 1,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "figma.com",
+      "score": 86,
+      "grade": "B",
+      "dmarc_policy": "quarantine",
+      "spf_lookups": 4,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "twilio.com",
+      "score": 85,
+      "grade": "B",
+      "dmarc_policy": "reject",
+      "spf_lookups": 2,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "postman.com",
+      "score": 79,
+      "grade": "C",
+      "dmarc_policy": "quarantine",
+      "spf_lookups": 1,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    },
+    {
+      "domain": "notion.so",
+      "score": 78,
+      "grade": "C",
+      "dmarc_policy": "quarantine",
+      "spf_lookups": 0,
+      "bimi_present": true,
+      "scanned_at_utc": "2026-12-24"
+    }
+  ]
+}

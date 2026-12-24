@@ -1,6 +1,6 @@
 # DMARC, SPF & BIMI Adoption Benchmark (20 Major SaaS & Dev Domains)
 
-[![DMARCPulse Badge](https://getdmarcpulse.com/badge/getdmarcpulse.com.svg)](https://getdmarcpulse.com/badges)
+[![DMARCPulse Badge](https://getdmarcpulse.com/badge/getdmarcpulse.com.svg)](https://getdmarcpulse.com/badges) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25587691.svg)](https://doi.org/10.5281/zenodo.25587691)
 
 Open-data (CC BY 4.0) passive DNS snapshot run on **2026-12-24 UTC** across **20/20** major SaaS & developer domains using the public [DMARCPulse API](https://getdmarcpulse.com/openapi.json).
 

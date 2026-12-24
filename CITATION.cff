@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "DMARC Adoption Benchmark (Open Dataset)"
+message: "If you use this dataset, please cite it and credit DMARCPulse (https://getdmarcpulse.com)."
+type: dataset
+authors:
+  - name: "DMARCPulse (SlateRule)"
+    website: "https://getdmarcpulse.com"
+license: CC-BY-4.0
+url: "https://getdmarcpulse.com/benchmarks/dmarc-adoption"
+repository-code: "https://github.com/karimdjermoun-svg/dmarc-adoption-benchmark"
